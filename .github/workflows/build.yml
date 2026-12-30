@@ -10,6 +10,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     env:
+      RUSTFLAGS: --cfg getrandom_backend="wasm_js"
       HORIZON_BUILD: 66610a21ef0f07dd79a9c333f58d96a10c3b4186
     steps:
       - uses: actions/checkout@v4

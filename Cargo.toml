@@ -18,4 +18,5 @@ regex = "1"
 ureq = { version = "2", default-features = false, features = ["tls", "json"] }
 
 [target.'cfg(target_arch = "wasm32")'.dependencies]
+ring = { version = "0.17", features = ["wasm32_unknown_unknown_js"] }
 getrandom = { version = "0.2", features = ["js"] }
