@@ -10,7 +10,7 @@ description = "Emoji images and replacement in chat, from asset packs and Twemoj
 path = "src/lib.rs"
 
 [dependencies]
-rustls-pki-types = { version = "1", features = ["std"] }
+rustls-pki-types = { version = "1", features = ["std", "web"] }
 horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
